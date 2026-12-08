@@ -1,0 +1,27 @@
+{
+    "compare": [
+        {
+            "antenna": {
+                "efficiency": 0.9,
+                "elements": 8,
+                "kind": "array",
+                "spacing_wl": 0.5,
+                "steer_deg": 0.0,
+                "taper": "uniform"
+            },
+            "label": "uniform-8"
+        },
+        {
+            "antenna": {
+                "efficiency": 0.9,
+                "elements": 8,
+                "kind": "array",
+                "spacing_wl": 0.5,
+                "steer_deg": 0.0,
+                "taper": "hann"
+            },
+            "label": "hann-8"
+        }
+    ],
+    "name": "uniform-vs-hann-8"
+}

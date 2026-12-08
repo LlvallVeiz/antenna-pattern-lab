@@ -1,0 +1,11 @@
+{
+    "antenna": {
+        "efficiency": 0.9,
+        "elements": 8,
+        "kind": "array",
+        "spacing_wl": 0.5,
+        "steer_deg": 30.0,
+        "taper": "uniform"
+    },
+    "name": "array-8-steered-30"
+}

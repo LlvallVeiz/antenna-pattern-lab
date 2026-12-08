@@ -1,0 +1,19 @@
+{
+  "half-wave-dipole": {
+    "kind": "dipole",
+    "config": {
+      "kind": "dipole",
+      "efficiency": 0.95,
+      "length_wl": 0.5
+    },
+    "directivity_linear": 1.6409223769845853,
+    "directivity_dbi": 2.1508803745492284,
+    "gain_dbi": 1.9281164274377058,
+    "hpbw_deg": 78.077719039697,
+    "fnbw_deg": 180.0,
+    "sidelobe_level_db": null,
+    "front_to_back_db": 0.0,
+    "beam_direction_deg": 90.0,
+    "beam_direction_reference": "deg from antenna axis"
+  }
+}

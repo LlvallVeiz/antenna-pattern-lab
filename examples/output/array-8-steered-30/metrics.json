@@ -1,0 +1,22 @@
+{
+  "array-8-steered-30": {
+    "kind": "array",
+    "config": {
+      "kind": "array",
+      "efficiency": 0.9,
+      "elements": 8,
+      "spacing_wl": 0.5,
+      "steer_deg": 30.0,
+      "taper": "uniform"
+    },
+    "directivity_linear": 7.9999999995228706,
+    "directivity_dbi": 9.030899869660418,
+    "gain_dbi": 8.573324964053667,
+    "hpbw_deg": 14.835612393171928,
+    "fnbw_deg": 34.11999999999999,
+    "sidelobe_level_db": -12.797347820982433,
+    "front_to_back_db": 120.0,
+    "beam_direction_deg": 30.0,
+    "beam_direction_reference": "deg from broadside"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "antenna": {
+        "efficiency": 0.95,
+        "kind": "dipole",
+        "length_wl": 0.5
+    },
+    "name": "half-wave-dipole"
+}

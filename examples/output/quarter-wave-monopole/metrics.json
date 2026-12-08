@@ -1,0 +1,19 @@
+{
+  "quarter-wave-monopole": {
+    "kind": "monopole",
+    "config": {
+      "kind": "monopole",
+      "efficiency": 0.85,
+      "height_wl": 0.25
+    },
+    "directivity_linear": 3.281374869320066,
+    "directivity_dbi": 5.160558476909285,
+    "gain_dbi": 4.454747734052213,
+    "hpbw_deg": 39.048859519848484,
+    "fnbw_deg": 90.02,
+    "sidelobe_level_db": null,
+    "front_to_back_db": 0.0,
+    "beam_direction_deg": 90.0,
+    "beam_direction_reference": "deg from antenna axis"
+  }
+}

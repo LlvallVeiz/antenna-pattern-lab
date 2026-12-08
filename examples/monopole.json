@@ -1,0 +1,8 @@
+{
+    "antenna": {
+        "efficiency": 0.85,
+        "height_wl": 0.25,
+        "kind": "monopole"
+    },
+    "name": "quarter-wave-monopole"
+}

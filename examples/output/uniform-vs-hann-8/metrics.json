@@ -1,0 +1,42 @@
+{
+  "uniform-8": {
+    "kind": "array",
+    "config": {
+      "kind": "array",
+      "efficiency": 0.9,
+      "elements": 8,
+      "spacing_wl": 0.5,
+      "steer_deg": 0.0,
+      "taper": "uniform"
+    },
+    "directivity_linear": 8.00010154547017,
+    "directivity_dbi": 9.030954995366274,
+    "gain_dbi": 8.573380089759523,
+    "hpbw_deg": 12.80252640912396,
+    "fnbw_deg": 28.960000000000008,
+    "sidelobe_level_db": -12.797363441426493,
+    "front_to_back_db": 0.0,
+    "beam_direction_deg": 0.0,
+    "beam_direction_reference": "deg from broadside"
+  },
+  "hann-8": {
+    "kind": "array",
+    "config": {
+      "kind": "array",
+      "efficiency": 0.9,
+      "elements": 8,
+      "spacing_wl": 0.5,
+      "steer_deg": 0.0,
+      "taper": "hann"
+    },
+    "directivity_linear": 4.6667012189638255,
+    "directivity_dbi": 6.690099964906702,
+    "gain_dbi": 6.232525059299951,
+    "hpbw_deg": 23.77655449868853,
+    "fnbw_deg": 69.68,
+    "sidelobe_level_db": -32.41592407060193,
+    "front_to_back_db": 0.0,
+    "beam_direction_deg": 0.0,
+    "beam_direction_reference": "deg from broadside"
+  }
+}

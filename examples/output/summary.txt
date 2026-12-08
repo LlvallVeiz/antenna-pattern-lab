@@ -1,0 +1,5 @@
+half-wave-dipole: D=1.6409 (2.151 dBi), gain=1.928 dBi, HPBW=78.078 deg, FNBW=180.000 deg, SLL=n/a dB, F/B=0.000 dB, beam=90.000 deg from antenna axis
+array-8-steered-30: D=8.0000 (9.031 dBi), gain=8.573 dBi, HPBW=14.836 deg, FNBW=34.120 deg, SLL=-12.797 dB, F/B=120.000 dB, beam=30.000 deg from broadside
+uniform-8: D=8.0001 (9.031 dBi), gain=8.573 dBi, HPBW=12.803 deg, FNBW=28.960 deg, SLL=-12.797 dB, F/B=0.000 dB, beam=0.000 deg from broadside
+hann-8: D=4.6667 (6.690 dBi), gain=6.233 dBi, HPBW=23.777 deg, FNBW=69.680 deg, SLL=-32.416 dB, F/B=0.000 dB, beam=0.000 deg from broadside
+quarter-wave-monopole: D=3.2814 (5.161 dBi), gain=4.455 dBi, HPBW=39.049 deg, FNBW=90.020 deg, SLL=n/a dB, F/B=0.000 dB, beam=90.000 deg from antenna axis
